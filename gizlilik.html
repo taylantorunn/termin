@@ -2,7 +2,7 @@
 <header class="wrap top"><a class="brand" href="./"><img src="icon.png" alt="">Termin</a><nav><a href="gizlilik.html">Gizlilik</a><a href="destek.html">Destek</a></nav></header>
 <main class="doc">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Sürüm 2026-10-20 · Son güncelleme: 20 Ekim 2026</p>
+<p class="meta">Sürüm 2026-10-20 · Son güncelleme: 8 Aralık 2026</p>
 <p>Bu politika, Termin uygulamasının hangi verileri neden topladığını, nerede sakladığını ve kimlerle paylaştığını anlatır. Termin reklam göstermez, seni başka uygulama ve sitelerde takip etmez ve verilerini satmaz. KVKK kapsamındaki ayrıntılı bilgilendirme için <a href="aydinlatma.html">KVKK Aydınlatma Metni</a>, kullanım kuralları için <a href="kosullar.html">Kullanım Koşulları</a>.</p>
 
 <h2>Topladığımız veriler</h2>
@@ -16,6 +16,11 @@
 <li><strong>Günün Bulmacası:</strong> her gün bulmacaya başladığın ve çözdüğün zaman ile süren. Süren üyesi olduğun grupların sıralamasında görünür. Grup arkadaşına "dürt" dediğinde bu da kaydedilir.</li>
 <li><strong>Kullanım sayıları:</strong> uygulamayı hangi gün açtığın ve bazı özelliklerin (asistan, sohbet, bulmaca, bukalemun) kaç kez kullanıldığı. Sadece uygulamayı geliştirmek için, toplu olarak bakılır; reklam ya da takip için kullanılmaz.</li>
 <li><strong>Asistan:</strong> asistana yazdığın ve yapıştırdığın metin, görev çıkarmak için Google Gemini'ye gönderilir (ayrıntılar aşağıda). Bu metni biz <strong>saklamayız</strong>; sadece o gün kaç soru sorduğunu sayarız. Asistan iznini verip vermediğin ve tarihi de saklanır.</li>
+<li><strong>Apple ile giriş:</strong> Apple ile girersen Apple'ın paylaştığı ad ve e-posta adresi (Apple'ın gizlediği bir adres olabilir).</li>
+<li><strong>Anlık bildirimler:</strong> grup daveti, sana atanan görev, sohbet mesajı ve mailden gelen tarihler için iPhone'unun bildirim adresi (push token) ve dil tercihin. Çıkış yapınca silinir.</li>
+<li><strong>Termin Premium:</strong> aboneliğinin durumu ve bitiş tarihi. Ödemeyi Apple alır; kart ve ödeme bilgilerini biz görmeyiz.</li>
+<li><strong>Mailden görev (Premium, ayrı izinle):</strong> Termin adresine yönlendirdiğin, <strong>seçtiğin göndericilerden</strong> gelen mailler; gönderen, konu, kısa özet ve maildeki tarihlerden çıkarılan görevler. Seçmediğin göndericilerden gelen mailler okunmadan atılır, gönderen ve konusu saklanmaz. Mailin ham hâli 30 gün, kayıtları 90 gün sonra silinir. Tarihi net olan görevler Ajandam'a kendiliğinden eklenir ve tek dokunuşla geri alınabilir.</li>
+<li><strong>Hata kayıtları:</strong> uygulama bir hatayla karşılaşırsa hata mesajı ve teknik iz (hangi kod satırında olduğu), uygulama sürümü ve platform. Görev veya mesaj içeriği gönderilmez; 30 gün sonra silinir.</li>
 </ul>
 
 <h2>Verilerin saklandığı yer</h2>
@@ -27,12 +32,13 @@
 <li>Buki (bukalemun), bildirim ayarların, dil tercihin ve hatırlatıcılar telefonunda tutulur.</li>
 </ul>
 
-<h2>Asistan ve Google Gemini</h2>
+<h2>Asistan, Mailden görev ve Google Gemini</h2>
 <ul>
 <li>Asistanı kullanmadan önce senden <strong>ayrı bir izin</strong> isteriz (kayıttan sonra ya da asistanı ilk açtığında). İzin vermezsen Termin'in geri kalanı çalışır; sadece asistan kapalı kalır.</li>
 <li>İzin verirsen yazdığın metin, cevap ve görev önerisi üretmek için Google'ın Gemini API'sine gönderilir. Bu, verinin Google'ın yurt dışındaki sunucularına aktarılması demektir.</li>
 <li>Termin, Gemini API'nin <strong>ücretli katmanını</strong> kullanıyor; Google bu içerikleri modellerini eğitmek için kullanmaz. Yine de asistana şifre, kimlik, sağlık bilgisi gibi hassas şeyler yazma.</li>
 <li>İznini istediğin zaman <strong>☰ → Ayarlar → Asistan (Google Gemini)</strong> anahtarından geri alabilirsin; o andan sonra asistana yazdığın hiçbir şey gönderilmez.</li>
+<li><strong>Mailden görev</strong> için de ayrı izin isteriz. İzin verirsen seçtiğin göndericilerden gelen maillerin metni, özet ve tarih çıkarmak için Gemini'ye gönderilir. İzni Mailden görev ekranından geri alabilirsin; o andan sonra mailler işlenmez.</li>
 </ul>
 
 <h2>Yurt dışına aktarım ve açık rıza (KVKK)</h2>
@@ -47,7 +53,10 @@
 <li><strong>Supabase:</strong> verilerin saklandığı altyapı sağlayıcısı (sunucular Almanya'da).</li>
 <li><strong>Google (Gemini API):</strong> sadece izin verdiysen, asistana yazdığın metin.</li>
 <li><strong>E-posta servisi (Brevo):</strong> sadece kayıt onay kodu ve şifre sıfırlama mailleri için e-posta adresin.</li>
-<li><strong>Apple / Google:</strong> uygulamanın dağıtımı. Hatırlatıcılar telefonunda yerel olarak oluşturulur; şu an uzaktan anlık bildirim (push) servisi kullanılmıyor.</li>
+<li><strong>Google (Gemini API), Mailden görev:</strong> sadece izin verdiysen, seçtiğin göndericilerden gelen maillerin metni.</li>
+<li><strong>Apple:</strong> uygulamanın dağıtımı, Apple ile giriş, App Store ödemeleri ve anlık bildirimlerin iletilmesi (Apple Push Notification service).</li>
+<li><strong>RevenueCat:</strong> Termin Premium aboneliğinin durumunu takip etmek için hesap kimliğin (rastgele bir numara) ve App Store satın alma kayıtların. E-posta adresin veya görevlerin paylaşılmaz.</li>
+<li><strong>Cloudflare:</strong> Termin mail adresine gelen mailleri sunucumuza iletir; maili kendisi saklamaz.</li>
 </ul>
 <p>Bunların dışında hiçbir üçüncü tarafla veri paylaşmayız, satmayız, reklam için kullanmayız.</p>
 
@@ -69,7 +78,8 @@
 <p><strong>Where it's stored:</strong> with Supabase, on servers in Germany (Frankfurt, AWS eu-central-1). Calendar links, Buki, notification settings, language and reminders stay on your phone.</p>
 <p><strong>Assistant and Google Gemini:</strong> we ask for separate consent before the assistant is used. If you agree, what you type or paste is sent to Google's Gemini API (servers abroad) to propose tasks; we don't store that text, only how many questions you asked that day. Termin uses the paid Gemini API tier; Google does not use this content to train its models. Still, don't enter sensitive information. You can withdraw consent any time in ☰ → Settings → Assistant (Google Gemini); without it everything else keeps working.</p>
 <p><strong>Explicit consent (KVKK):</strong> at sign-up we ask for your explicit consent to store your data on servers in Germany; sending assistant text to Google needs a separate, optional consent. To use your rights (access, correction, deletion, withdrawing consent) email <a href="mailto:destek@usetermin.com">destek@usetermin.com</a>.</p>
-<p><strong>Sharing:</strong> only Supabase (storage), Google Gemini (assistant text, with consent) and Brevo (sign-up and password emails). No ads, no tracking across other apps or sites, no selling data. Delete your account in ☰ → Settings → Delete my account (see <a href="hesap-silme.html">account deletion</a>). Not intended for children under 13.</p>
+<p><strong>Also:</strong> if you sign in with Apple, the name and email Apple shares (possibly a private relay address); your iPhone's push token and language for notifications (removed when you sign out); your Termin Premium status and end date (Apple takes the payment, we never see card details); with Premium and a separate consent, <strong>Mailden görev</strong>: mail forwarded to your Termin address from senders you chose (sender, subject, a short summary and tasks found in it), with mail from other senders dropped unread; raw mail is deleted after 30 days and the records after 90 days; tasks with a clear date are added to your agenda automatically and can be undone with one tap. If the app hits an error, the error message, technical trace, app version and platform (no task or message content), deleted after 30 days.</p>
+<p><strong>Sharing:</strong> only Supabase (storage), Google Gemini (assistant text and, with consent, forwarded mail), Brevo (sign-up and password emails), Apple (distribution, Sign in with Apple, App Store payments and push notifications), RevenueCat (subscription status, using a random account ID and App Store purchase records) and Cloudflare (relays mail to your Termin address, stores nothing). No ads, no tracking across other apps or sites, no selling data. Delete your account in ☰ → Settings → Delete my account (see <a href="hesap-silme.html">account deletion</a>). Not intended for children under 13.</p>
 </main>
 <footer class="wrap"><div><a href="gizlilik.html">Gizlilik politikası</a><a href="kosullar.html">Kullanım koşulları</a><a href="aydinlatma.html">KVKK Aydınlatma</a><a href="hesap-silme.html">Hesap silme</a><a href="destek.html">Destek</a><a href="mailto:destek@usetermin.com">destek@usetermin.com</a><a href="https://instagram.com/apptermin" rel="noopener">Instagram</a></div><div>© 2026 Termin</div></footer>
 </body></html>
